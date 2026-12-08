@@ -1,97 +1,256 @@
-# 👋 Hi, I'm Ahsan Danish  
-### 💼 Senior Full-Stack Developer | AI Automation Engineer | DevOps | Laravel, Node.js, React & Vue.js
-> Building scalable web applications, intelligent automations, and reliable production systems with modern technologies.
+<img width="100%" src="./assets/banner.svg" alt="Ahsan Danish — Full-Stack Developer" />
 
-I'm a **Full-Stack Software Developer** specializing in **Laravel, PHP, Node.js, React, and Vue.js**, with 5+ years of experience building, modernizing, and deploying web applications.
+<div align="center">
 
-My expertise spans backend architecture, modern frontend development, REST APIs, database optimization, AI integration, workflow automation, and deployment automation. I focus on transforming complex requirements into secure, maintainable, and high-performance software.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=EE7A45&center=true&vCenter=true&width=640&lines=Laravel+%C2%B7+Livewire+%C2%B7+Filament+%C2%B7+PHP+8.3;Government-scale+systems+for+50%2C000%2B+users;AI+voice+agents+%26+workflow+automation;React+%C2%B7+Next.js+%C2%B7+Vue+%C2%B7+React+Native" alt="Typing intro" />
 
-I also work with AI-powered development tools to accelerate delivery, automate repetitive tasks, and improve development workflows, without compromising code quality or maintainability.
+<br/>
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ahsandanishrad-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahsandanishrad)
+[![Email](https://img.shields.io/badge/Email-Hire%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahsandanish.rad@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-14306a?style=for-the-badge&logo=webflow&logoColor=white)](https://ahsan-danish-rad.webflow.io)
+[![Fiverr](https://img.shields.io/badge/Fiverr-carlosb__rad-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white)](https://www.fiverr.com/carlosb_rad)
 
-### ⚙️ Tech Stack
+<br/>
 
-**Backend Development**
-`PHP` · `Laravel` · `CodeIgniter` · `Node.js` · `REST APIs`
+| 🗓️ **5+ years** | 📦 **37+ repositories** | 🏛️ **800+ departments** | 👥 **50,000+ users** |
+|:---:|:---:|:---:|:---:|
+| building for the web | most private (client & gov) | served by my systems | on one platform I lead |
 
-**Frontend Development**
-`React.js` · `Next.js` · `Vue.js` · `TypeScript` · `JavaScript` · `Tailwind CSS` · `Bootstrap`
-
-**Databases**
-`MySQL` · `PostgreSQL` · `MongoDB` · `MariaDB`
-
-**AI & Automation**
-`AI Integration` · `LLM APIs` · `Claude Code` · `Codex` · `Workflow Automation` · `AI-Assisted Development`
-
-**DevOps & Deployment**
-`Docker` · `Git` · `CI/CD` · `Linux` · `Server Administration` · `Deployment Automation` · `Apache` · `Nginx`
-
-**CMS & No-Code Platforms**
-`WordPress` · `Webflow` · `Framer`
-
-**Testing & Quality**
-`Pest` · `PHPUnit` · `Automated Testing` · `Code Optimization`
+</div>
 
 ---
 
-### 💼 Professional Experience
+## 👨‍💻 About Me
 
-**Software Developer | AJK Information Technology Board**
+I'm a **full-stack software developer** specialising in **Laravel, PHP, Node.js, React and Vue.js**. I build, modernise and deploy web applications, from database design to the last pixel of the UI.
 
-- Develop and maintain government web applications, digital platforms, and business-critical systems.
-- Modernize legacy applications using current Laravel and PHP technologies.
-- Build secure, scalable backend systems, REST APIs, dashboards, and role-based access controls.
-- Optimize database architecture, reporting performance, and application reliability.
-- Automate development and deployment workflows using Git-based practices.
-- Integrate AI capabilities and modern development tools into software workflows.
+My work covers backend architecture, REST APIs, database optimisation, **AI integration**, workflow automation and deployment automation. I turn complex requirements into **secure, maintainable, high-performance software**.
 
-**Featured Project: Biometric Attendance System (BAS)**
+> 🔒 Most of my production code lives in **private government and client repositories**. The projects below describe that work. I'm happy to walk through code on a call.
 
-Lead development and modernization of a government-wide biometric attendance platform, upgrading legacy Laravel applications and rebuilding core components using Laravel 13, PHP 8.3, Livewire 4, and Tailwind CSS.
+```php
+<?php
 
-The platform supports large-scale employee attendance management, biometric device synchronization, mobile integrations, reporting, and AI-powered natural-language queries.
+namespace Carlosbrath;
+
+final class AhsanDanish extends Developer
+{
+    public function stack(): array
+    {
+        return [
+            'backend'  => [PHP::class, Laravel::class, Livewire::class, Filament::class, CodeIgniter::class, NodeJs::class],
+            'frontend' => [React::class, NextJs::class, Vue::class, TypeScript::class, Tailwind::class, Alpine::class],
+            'mobile'   => [ReactNative::class, Expo::class],
+            'ai'       => [OpenAI::class, Anthropic::class, ElevenLabs::class, Retell::class, Bland::class],
+            'data'     => [MySql::class, Postgres::class, MongoDb::class, MariaDb::class],
+            'devops'   => [Docker::class, Linux::class, Nginx::class, Apache::class, GithubActions::class],
+        ];
+    }
+
+    public function motto(): string
+    {
+        return 'Build with purpose. Automate with intelligence. Deliver with quality.';
+    }
+}
+```
+
+## ⚙️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=php,laravel,nodejs,js,ts,react,nextjs,vue,tailwind,bootstrap&perline=10" alt="Languages and frameworks" />
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,docker,nginx,linux,git,github,githubactions,wordpress&perline=10" alt="Data, DevOps and tools" />
+
+</div>
+
+<table>
+<tr><td><b>🧠 AI & Automation</b></td><td>OpenAI · Anthropic · ElevenLabs · Retell · Bland · n8n · LLM APIs · Claude Code · Codex</td></tr>
+<tr><td><b>🧰 Laravel ecosystem</b></td><td>Livewire · Filament · Inertia · Sanctum · Queues · stancl/tenancy · Pest · PHPUnit</td></tr>
+<tr><td><b>🚀 DevOps</b></td><td>Docker · CI/CD · Linux servers · Nginx / Apache · VPS & aaPanel · Cloudflare</td></tr>
+<tr><td><b>🌐 CMS & No-code</b></td><td>WordPress (custom plugins) · Webflow · Framer · Shopify apps</td></tr>
+</table>
+
+---
+
+## ⭐ Featured Work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏛️ Biometric Attendance System
+`Laravel 13` `PHP 8.3` `Livewire 4` `Tailwind`
+
+**Lead developer.** Government-wide attendance for **800+ departments and 50,000+ employees** in AJK. I modernised a 2014 Laravel 5 platform, adding biometric device sync, mobile integration, reporting and **AI natural-language queries**.
+
+🔒 Private · Government
+
+</td>
+<td width="50%" valign="top">
+
+### 📝 E-Office AJK
+`Laravel` `ElevenLabs` `REST APIs`
+
+A paperless file and letter workflow for government offices, with **voice-assisted drafting** of official letters using ElevenLabs.
+
+🔒 Private · Government
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 Forevestor
+`Laravel` `React Native` `Expo` `VPS`
+
+An investment and prediction-markets platform (forevestor.com) with a companion mobile app built in React Native.
+
+🔒 Private · Product
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 Multi-tenant E-commerce SaaS
+`Laravel 13` `Filament v3` `stancl/tenancy` `Cloudflare`
+
+A SaaS that gives small businesses in Pakistan their own online store on a custom domain, all managed from one platform.
+
+[🌐 Public repo](https://github.com/carlosbrath/ecom-cms)
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🚀 What I Do
+## 📂 All Projects
 
-- **Full-Stack Development:** Build complete web applications from database design to responsive user interfaces.
-- **Backend Engineering:** Develop maintainable Laravel applications, APIs, integrations, and scalable architectures.
-- **AI Automation:** Integrate AI capabilities and automate repetitive development and business workflows.
-- **DevOps & Deployment:** Streamline deployments, manage application servers, and improve release reliability.
-- **Performance Optimization:** Improve database queries, reporting, application response times, and system reliability.
-- **Legacy Modernization:** Upgrade older applications while preserving critical business functionality.
+<details open>
+<summary><b>🏛️ Government & Public Sector</b></summary>
+<br/>
+
+| Project | Stack | What it solves |
+|---|---|---|
+| **AJK Nursing Medical College Admission Portal** 🔒 | Laravel 12 · Livewire 4 | Online admissions: applications, documents, merit and admin review in one place. |
+| **AGO Case Management** 🔒 | WordPress plugin · PHP | Office-only case records for the Advocate General Office AJK: cases, hearing dates, documents, roles. |
+| **Overseas Kashmiris' Grievance Portal** 🔒 | Laravel | Overseas citizens file and track complaints, and departments get routing and status updates. |
+| [**Judiciary Complaints Portal**](https://github.com/carlosbrath/judiciary-complaints) | Laravel | Complaint submission and tracking workflow for a judicial office. |
+| **AJK ITB Job Portal** 🔒 | Laravel | Job postings, applications and shortlisting for government recruitment. |
+
+</details>
+
+<details open>
+<summary><b>🚀 SaaS & Products</b></summary>
+<br/>
+
+| Project | Stack | What it solves |
+|---|---|---|
+| **Gartak** 🔒 | Laravel · Next.js · TypeScript | Restaurant ordering and delivery platform: menus, orders and delivery management. |
+| **Vehicle Showroom System** 🔒 | Laravel | Showroom management with Admin / Seller / Investor / Purchaser roles, cash and bank-lease sales, 1,170 vehicle models. |
+| **Employee Productivity HRM** 🔒 | Laravel | Task assignment and productivity monitoring for Allstar Technologies (Jira + Time Doctor style). |
+| **Perfect Essay Writing** 🔒 | Laravel | Marketplace to hire human essay experts. |
+
+</details>
+
+<details open>
+<summary><b>🧩 Client Projects</b></summary>
+<br/>
+
+| Project | Stack | What it solves |
+|---|---|---|
+| **Selfie Booth Kiosk** 🔒 | Vue | Event photo booth for Mobilink Bank × Lok Virsa: countdown, frames, 4×6 printing, QR download to WhatsApp. |
+| **Memorial Stories (Shopify App)** 🔒 | Shopify · Remix / React | Public submission of stories about road-accident victims, with admin moderation. |
+| **AP LED World Lighting** 🔒 | Laravel | SEO-friendly rebuild of a Houston LED supplier's site with an admin CMS. |
+| **MaxiGFX** 🔒 | Laravel · Blade | Business website with an admin panel. |
+| **Orosols** 🔒 | CodeIgniter | Digital marketing agency website. |
+| **Radosol** 🔒 | CodeIgniter 4 | Company website. |
+
+</details>
+
+<details open>
+<summary><b>🌱 Open Source</b></summary>
+<br/>
+
+| Project | Stack | What it is |
+|---|---|---|
+| [**WP Chatbot**](https://github.com/carlosbrath/wp-chatbot) | WordPress · PHP · JS | Floating chat assistant that collects enquiries into wp-admin. No API key needed. |
+| [**My Budget**](https://github.com/carlosbrath/my-budget) | JavaScript · PWA | Installable personal budget app (PKR): expenses, income, committees, lend & borrow. |
+| [**Feedback System**](https://github.com/carlosbrath/feedback-system) | JavaScript | Users submit, view and vote on product feedback for product teams. |
+| [**Storytelling**](https://github.com/carlosbrath/storytelling) | Web app | Short-form video storytelling app: upload, watch, like and comment. |
+
+</details>
 
 ---
 
-### 🌐 Connect With Me
+## 💼 Experience
 
-📫 **Email:** [ahsandanish.rad@gmail.com](mailto:ahsandanish.rad@gmail.com)  
-💬 **LinkedIn:** [linkedin.com/in/ahsandanishrad](https://www.linkedin.com/in/ahsandanishrad)  
-💻 **GitHub:** [github.com/carlosbrath](https://github.com/carlosbrath)  
-🌐 **Portfolio:** [ahsan-danish-rad.webflow.io](https://ahsan-danish-rad.webflow.io)
+| Role | Company | Period |
+|---|---|---|
+| **Freelance Full-Stack Developer** | Fiverr · direct clients · agencies | Oct 2020 – Present |
+| **Senior Full-Stack Developer** | AJK Information Technology Board | Feb 2024 – Jan 2026 |
+| **PHP Laravel Developer** | All-star Technologies | Feb 2023 – Jan 2024 |
+| **Full-Stack Web Developer** | Essentia Technology | Feb 2022 – Jan 2023 |
+| **Junior Web Developer** | BellMedex | Feb 2021 – Jan 2022 |
+
+**At AJK ITB**, I built and maintained government web applications and modernised legacy systems with current Laravel and PHP. I also built secure APIs, dashboards and role-based access, optimised databases and reporting, and automated Git-based deployments.
+
+## 🚀 What I Do
+
+| | |
+|---|---|
+| 🧱 **Full-Stack Development** | Complete web apps, from database design to responsive UI |
+| ⚙️ **Backend Engineering** | Maintainable Laravel apps, APIs, integrations, scalable architecture |
+| 🤖 **AI Automation** | AI voice agents, LLM features and automated business workflows |
+| ☁️ **DevOps & Deployment** | Server setup, CI/CD and reliable releases |
+| ⚡ **Performance** | Faster queries, reports and response times |
+| ♻️ **Legacy Modernisation** | Upgrading old apps without breaking critical features |
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://streak-stats.demolab.com?user=carlosbrath&hide_border=true&background=0d1f45&ring=ee7a45&fire=ee7a45&currStreakLabel=ee7a45&stroke=14306a&sideLabels=e6ecff&currStreakNum=ffffff&sideNums=ffffff&dates=a9b8d6" alt="GitHub streak" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=carlosbrath&theme=tokyonight" alt="GitHub stats" />
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=carlosbrath&theme=tokyonight" alt="Contribution details" />
+
+</div>
+
+**🗂️ Primary language across my 37 repositories (public + private)**
+
+```text
+PHP              11 repos  ███████░░░░░░░░░░░░░░░░░░  29.73 %
+JavaScript        7 repos  █████░░░░░░░░░░░░░░░░░░░░  18.92 %
+HTML              7 repos  █████░░░░░░░░░░░░░░░░░░░░  18.92 %
+Blade (Laravel)   3 repos  ██░░░░░░░░░░░░░░░░░░░░░░░  08.11 %
+CSS               3 repos  ██░░░░░░░░░░░░░░░░░░░░░░░  08.11 %
+Vue               2 repos  █░░░░░░░░░░░░░░░░░░░░░░░░  05.41 %
+TypeScript        1 repo   █░░░░░░░░░░░░░░░░░░░░░░░░  02.70 %
+Other             3 repos  ██░░░░░░░░░░░░░░░░░░░░░░░  08.11 %
+```
 
 ---
 
-### 📊 GitHub Stats
+## 🧠 Beyond Code
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=carlosbrath&show_icons=true&theme=default&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=carlosbrath&layout=compact&hide_border=true&theme=default" alt="Most used programming languages" />
-</p>
+- 🌌 An astrophile fascinated by the cosmos, with **Sirius** as my favourite star.
+- 🧪 Always experimenting with new technologies, AI tools and better engineering practices.
+- 📚 Continuously learning, building and improving.
 
----
+## 🤝 Let's Work Together
 
-### 🧠 Beyond Code
+Need a Laravel back end, an AI automation, a legacy upgrade, or an extra developer for your agency? I work as a freelancer and white-label developer.
 
-- 🌌 An astrophile fascinated by the cosmos, with **Sirius** as my favorite star.
-- 🧪 Always experimenting with new technologies, AI tools, and better engineering practices.
-- 🛠️ Passionate about turning complex problems into practical software solutions.
-- 📚 Continuously learning, building, and improving.
+<div align="center">
 
----
+[![Email me](https://img.shields.io/badge/ahsandanish.rad@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahsandanish.rad@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahsandanishrad)
 
 ⭐ *"Build with purpose. Automate with intelligence. Deliver with quality."*
 
-© 2026 — [Ahsan Danish](https://ahsan-danish-rad.webflow.io)
+</div>
+
