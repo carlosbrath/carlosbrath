@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071229"/>
+      <stop offset="0.55" stop-color="#0d1f45"/>
+      <stop offset="1" stop-color="#14306a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.88" cy="0.1" r="0.6">
+      <stop offset="0" stop-color="#4682ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#4682ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.05" cy="1" r="0.5">
+      <stop offset="0" stop-color="#ee7a45" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ee7a45" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow2)"/>
+  <g font-family="'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <text x="70" y="88" fill="#ee7a45" font-size="20" font-weight="700" letter-spacing="4">FULL-STACK DEVELOPER · ISLAMABAD</text>
+    <text x="68" y="160" fill="#ffffff" font-size="72" font-weight="800">Ahsan Danish</text>
+    <rect x="70" y="182" width="90" height="5" rx="2.5" fill="#ee7a45"/>
+    <text x="70" y="228" fill="#c9d5f0" font-size="24">Laravel · React · Next.js · Vue · React Native · AI Automation · DevOps</text>
+  </g>
+  <g font-family="'Fira Code', Consolas, monospace" font-size="15" fill="#8fa6d6" opacity="0.55">
+    <text x="830" y="70">$ php artisan make:solution</text>
+    <text x="830" y="96">✔ secure</text>
+    <text x="830" y="120">✔ scalable</text>
+    <text x="830" y="144">✔ maintainable</text>
+    <text x="830" y="168">✔ shipped</text>
+  </g>
+</svg>
